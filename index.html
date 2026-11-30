@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/style.css" />
+  <link rel="stylesheet" href="./assets/style.css?v=4" />
 </head>
 <body class="fx-light">
   <div id="fx-root" class="fx-page">
@@ -25,8 +25,8 @@
         <nav class="site-nav" aria-label="Primary navigation">
           <a href="#about">About</a>
           <a href="#news">News</a>
-          <a href="#publications">Publications</a>
           <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
           <a href="#service">Service</a>
         </nav>
         <button id="theme-toggle" type="button" class="theme-btn" aria-label="Switch to dark theme" title="Switch theme">&#9790;</button>
@@ -109,37 +109,6 @@
         <div id="news-list" class="news-list"></div>
       </section>
 
-      <!-- Publications -->
-      <section id="publications" class="page-section">
-        <div class="section-header section-header-wrap">
-          <div class="section-title-group">
-            <h2 class="section-title">Publications</h2>
-            <span id="pub-count" class="meta-mono"></span>
-          </div>
-          <span class="meta-note">Synced with Google Scholar &middot; * denotes equal contribution</span>
-        </div>
-
-        <div class="pub-toolbar">
-          <div class="pub-toolbar-top">
-            <div class="pub-filters">
-              <button type="button" data-scope="selected" class="scope-btn pill-active">Selected</button>
-              <button type="button" data-scope="all" class="scope-btn pill-idle">All</button>
-              <button type="button" data-scope="first" class="scope-btn pill-idle">First / Co-First</button>
-            </div>
-            <input id="pub-search" type="search" class="pub-search" placeholder="Search title, venue, author, year..." aria-label="Search publications" />
-          </div>
-          <div class="pub-filters">
-            <button type="button" data-topic="all" class="topic-btn topic-all topic-active">All Topics</button>
-            <button type="button" data-topic="rl" class="topic-btn topic-rl">&bull; RL &amp; Reasoning</button>
-            <button type="button" data-topic="llm" class="topic-btn topic-llm">&bull; Post-Training &amp; LLMs</button>
-            <button type="button" data-topic="multimodal" class="topic-btn topic-multimodal">&bull; Multimodal &amp; Agents</button>
-            <button type="button" data-topic="data" class="topic-btn topic-data">&bull; Data-Centric &amp; Trustworthy</button>
-          </div>
-        </div>
-
-        <div id="pub-container" class="pub-container"></div>
-      </section>
-
       <!-- Experience -->
       <section id="experience" class="page-section">
         <div class="section-header">
@@ -189,6 +158,37 @@
         </div>
       </section>
 
+      <!-- Publications -->
+      <section id="publications" class="page-section">
+        <div class="section-header section-header-wrap">
+          <div class="section-title-group">
+            <h2 class="section-title">Publications</h2>
+            <span id="pub-count" class="meta-mono"></span>
+          </div>
+          <span class="meta-note">Synced with Google Scholar &middot; * denotes equal contribution</span>
+        </div>
+
+        <div class="pub-toolbar">
+          <div class="pub-toolbar-top">
+            <div class="pub-filters">
+              <button type="button" data-scope="selected" class="scope-btn pill-active">Selected</button>
+              <button type="button" data-scope="all" class="scope-btn pill-idle">All</button>
+              <button type="button" data-scope="first" class="scope-btn pill-idle">First / Co-First</button>
+            </div>
+            <input id="pub-search" type="search" class="pub-search" placeholder="Search title, venue, author, year..." aria-label="Search publications" />
+          </div>
+          <div class="pub-filters">
+            <button type="button" data-topic="all" class="topic-btn topic-all topic-active">All Topics</button>
+            <button type="button" data-topic="rl" class="topic-btn topic-rl">&bull; RL &amp; Reasoning</button>
+            <button type="button" data-topic="llm" class="topic-btn topic-llm">&bull; Post-Training &amp; LLMs</button>
+            <button type="button" data-topic="multimodal" class="topic-btn topic-multimodal">&bull; Multimodal &amp; Agents</button>
+            <button type="button" data-topic="data" class="topic-btn topic-data">&bull; Data-Centric &amp; Trustworthy</button>
+          </div>
+        </div>
+
+        <div id="pub-container" class="pub-container"></div>
+      </section>
+
       <!-- Academic Service & Honors -->
       <section id="service" class="two-col-section">
         <div class="page-section">
@@ -224,6 +224,6 @@
     </main>
   </div>
 
-  <script src="./assets/app.js" defer></script>
+  <script src="./assets/app.js?v=4" defer></script>
 </body>
 </html>

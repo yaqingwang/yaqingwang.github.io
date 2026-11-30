@@ -753,7 +753,7 @@ body.fx-dark {
 
 .timeline-org {
   font-size: 0.98rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--fx-tx);
 }
 
@@ -770,13 +770,11 @@ body.fx-dark {
 }
 
 .timeline-current {
-  color: var(--fx-red);
-  font-weight: 600;
+  color: var(--fx-tx-2);
 }
 
 .timeline-role {
   font-size: 0.92rem;
-  font-style: italic;
   color: var(--fx-tx-2);
 }
 
