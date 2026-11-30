@@ -9,7 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./assets/style.css" />
 </head>
 <body class="fx-light">
@@ -28,8 +28,8 @@
           <a href="#publications">Publications</a>
           <a href="#experience">Experience</a>
           <a href="#service">Service</a>
-          <button id="theme-toggle" type="button" class="theme-btn" aria-label="Toggle color theme">Dark &#9790;</button>
         </nav>
+        <button id="theme-toggle" type="button" class="theme-btn" aria-label="Switch to dark theme" title="Switch theme">&#9790;</button>
       </div>
     </header>
 
@@ -46,7 +46,7 @@
           <div class="identity-text">
             <h1 class="hero-name">Yaqing Wang</h1>
             <p class="hero-role">Research Scientist &middot; Google DeepMind</p>
-            <p class="hero-email">yaqingwang [at] google.com &nbsp;&middot;&nbsp; yaqingwang90 [at] gmail.com</p>
+            <p class="hero-email"><span class="email-item">yaqingwang [at] google.com</span><span class="email-sep" aria-hidden="true">&middot;</span><span class="email-item">yaqingwang90 [at] gmail.com</span></p>
           </div>
 
           <div class="social-row">
@@ -147,39 +147,44 @@
         </div>
         <div class="timeline-list">
           <div class="timeline-row">
-            <div class="timeline-date timeline-current">Present</div>
-            <div class="timeline-body">
-              <div class="timeline-role">Research Scientist &middot; Google DeepMind</div>
-              <div class="timeline-desc">Core contributor to Gemini (post-training, RL environments, and task &amp; trajectory curation) and Project Astra (real-time agentic and proactive capabilities).</div>
+            <div class="timeline-head">
+              <div class="timeline-org">Google DeepMind</div>
+              <div class="timeline-date timeline-current">Present</div>
             </div>
+            <div class="timeline-role">Research Scientist</div>
+            <div class="timeline-desc">Core contributor to Gemini (post-training, RL environments, and task &amp; trajectory curation) and Project Astra (real-time agentic and proactive capabilities).</div>
           </div>
           <div class="timeline-row">
-            <div class="timeline-date">2021.10 &ndash; 2022.05</div>
-            <div class="timeline-body">
-              <div class="timeline-role">Part-time Researcher &middot; Microsoft Research, Redmond</div>
-              <div class="timeline-desc">Mentors: Subhabrata Mukherjee, Xiaodong Liu, Jianfeng Gao, Ahmed Hassan Awadallah.</div>
+            <div class="timeline-head">
+              <div class="timeline-org">Microsoft Research, Redmond</div>
+              <div class="timeline-date">Oct 2021 &ndash; May 2022</div>
             </div>
+            <div class="timeline-role">Part-time Researcher</div>
+            <div class="timeline-desc">Mentors: Subhabrata Mukherjee, Xiaodong Liu, Jianfeng Gao, Ahmed Hassan Awadallah.</div>
           </div>
           <div class="timeline-row">
-            <div class="timeline-date">2021.05 &ndash; 2021.08</div>
-            <div class="timeline-body">
-              <div class="timeline-role">Research Intern &middot; Microsoft Research, Redmond</div>
-              <div class="timeline-desc">Mentors: Subhabrata Mukherjee, Xiaodong Liu, Jianfeng Gao, Ahmed Hassan Awadallah.</div>
+            <div class="timeline-head">
+              <div class="timeline-org">Microsoft Research, Redmond</div>
+              <div class="timeline-date">May &ndash; Aug 2021</div>
             </div>
+            <div class="timeline-role">Research Intern</div>
+            <div class="timeline-desc">Mentors: Subhabrata Mukherjee, Xiaodong Liu, Jianfeng Gao, Ahmed Hassan Awadallah.</div>
           </div>
           <div class="timeline-row">
-            <div class="timeline-date">2020 Summer</div>
-            <div class="timeline-body">
-              <div class="timeline-role">Research Intern &middot; Microsoft Research &amp; AI, Redmond</div>
-              <div class="timeline-desc">Mentors: Subhabrata Mukherjee, Yuancheng Tu, Ming Wu, Ahmed Hassan Awadallah.</div>
+            <div class="timeline-head">
+              <div class="timeline-org">Microsoft Research &amp; AI, Redmond</div>
+              <div class="timeline-date">Summer 2020</div>
             </div>
+            <div class="timeline-role">Research Intern</div>
+            <div class="timeline-desc">Mentors: Subhabrata Mukherjee, Yuancheng Tu, Ming Wu, Ahmed Hassan Awadallah.</div>
           </div>
           <div class="timeline-row">
-            <div class="timeline-date">2019 Summer</div>
-            <div class="timeline-body">
-              <div class="timeline-role">Research Intern &middot; Amazon Research (Product Graph Team), Seattle</div>
-              <div class="timeline-desc">Mentors: Yifan Ethan Xu, Xian Li, Xin Luna Dong.</div>
+            <div class="timeline-head">
+              <div class="timeline-org">Amazon Research (Product Graph Team), Seattle</div>
+              <div class="timeline-date">Summer 2019</div>
             </div>
+            <div class="timeline-role">Research Intern</div>
+            <div class="timeline-desc">Mentors: Yifan Ethan Xu, Xian Li, Xin Luna Dong.</div>
           </div>
         </div>
       </section>

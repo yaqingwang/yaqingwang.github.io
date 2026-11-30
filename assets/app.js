@@ -67,7 +67,8 @@
       isDark = !isDark;
       bodyEl.classList.toggle('fx-dark', isDark);
       bodyEl.classList.toggle('fx-light', !isDark);
-      themeBtn.textContent = isDark ? 'Light \u2600' : 'Dark \u263E';
+      themeBtn.textContent = isDark ? '\u2600' : '\u263E';
+      themeBtn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
     });
   }
 
@@ -224,21 +225,32 @@
           const actionLine = document.createElement('div');
           actionLine.className = 'pub-actions';
 
+          const appendSeparator = () => {
+            if (actionLine.childElementCount === 0) return;
+            const sep = document.createElement('span');
+            sep.className = 'action-sep';
+            sep.setAttribute('aria-hidden', 'true');
+            sep.textContent = '\u00B7';
+            actionLine.appendChild(sep);
+          };
+
           (Array.isArray(p.links) ? p.links : []).forEach((lk) => {
             if (!lk || !isSafeUrl(lk.url)) return;
+            appendSeparator();
             const a = document.createElement('a');
             a.className = 'fx-link';
             a.setAttribute('href', lk.url);
             a.setAttribute('target', '_blank');
             a.setAttribute('rel', 'noopener noreferrer');
-            a.textContent = '[' + lk.label + ']';
+            a.textContent = lk.label;
             actionLine.appendChild(a);
           });
 
+          appendSeparator();
           const bibBtn = document.createElement('button');
           bibBtn.type = 'button';
           bibBtn.className = 'bib-toggle';
-          bibBtn.textContent = '[BibTeX]';
+          bibBtn.textContent = 'BibTeX';
           actionLine.appendChild(bibBtn);
 
           const bibBox = document.createElement('div');
