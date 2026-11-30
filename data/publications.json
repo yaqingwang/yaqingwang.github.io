@@ -47,13 +47,20 @@
       "year": "2026",
       "venueShort": "NeurIPS '26",
       "venueFull": "NeurIPS 2026 (Evaluations & Datasets Track)",
-      "topic": "reasoning",
+      "topic": "rl",
       "selected": true,
       "first": false,
       "title": "AtariBench: Evaluating Spatiotemporal Reasoning of Vision-Language Models in Atari Gameplay",
       "authors": "Mingjia Huo, Yao Fu, Bo Chang, Yaqing Wang, Dawei Zhu, Dylan Zhang, Xinyang Yi, Lichan Hong, Ed H. Chi, Hao Zhang, Jiaxi Tang",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2611.08755" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.08755"
+        }
+      ],
+      "topics": [
+        "rl",
+        "multimodal"
       ]
     },
     {
@@ -61,13 +68,20 @@
       "year": "2026",
       "venueShort": "ICML '26",
       "venueFull": "ICML 2026",
-      "topic": "reasoning",
+      "topic": "rl",
       "selected": true,
       "first": false,
       "title": "Diagnosing Multi-step Reasoning Failures in Black-box LLMs via Stepwise Confidence Attribution",
       "authors": "Xiaoou Liu, Tiejin Chen, Dengjia Zhang, Yaqing Wang, Lu Cheng, Hua Wei",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2605.19228" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2605.19228"
+        }
+      ],
+      "topics": [
+        "rl",
+        "llm"
       ]
     },
     {
@@ -75,14 +89,24 @@
       "year": "2026",
       "venueShort": "ICLR '26",
       "venueFull": "ICLR 2026",
-      "topic": "reasoning",
+      "topic": "rl",
       "selected": true,
       "first": false,
       "title": "Beyond Markovian: Reflective Exploration via Bayes-Adaptive RL for LLM Reasoning",
       "authors": "Shenao Zhang, Yaqing Wang, Yinxiao Liu, Tianqi Liu, Peter Grabowski, Eugene Ie, Zhaoran Wang, Yunxuan Li",
       "links": [
-        { "label": "Paper", "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c3837ae3d17a91b08bf5cc19280e7fd2-Abstract-Conference.html" },
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2505.20561" }
+        {
+          "label": "Paper",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c3837ae3d17a91b08bf5cc19280e7fd2-Abstract-Conference.html"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2505.20561"
+        }
+      ],
+      "topics": [
+        "rl",
+        "llm"
       ]
     },
     {
@@ -90,14 +114,22 @@
       "year": "2025",
       "venueShort": "Tech Report",
       "venueFull": "Google DeepMind Technical Report (arXiv:2507.06261)",
-      "topic": "reasoning",
+      "topic": "rl",
       "selected": true,
       "first": false,
       "award": "Core Contributor",
       "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",
       "authors": "Gemini Team, Google (Core Contributor: Yaqing Wang)",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2507.06261" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2507.06261"
+        }
+      ],
+      "topics": [
+        "rl",
+        "llm",
+        "multimodal"
       ]
     },
     {
@@ -105,13 +137,20 @@
       "year": "2025",
       "venueShort": "COLM '25",
       "venueFull": "Conference on Language Modeling (COLM) 2025",
-      "topic": "reasoning",
+      "topic": "rl",
       "selected": true,
       "first": false,
       "title": "Understanding the Uncertainty of LLM Explanations: A Perspective Based on Reasoning Topology",
       "authors": "Longchao Da, Xiaoou Liu, Jiaxin Dai, Lu Cheng, Yaqing Wang, Hua Wei",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2502.17026" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2502.17026"
+        }
+      ],
+      "topics": [
+        "rl",
+        "llm"
       ]
     },
     {
@@ -119,13 +158,19 @@
       "year": "2024",
       "venueShort": "NeurIPS '24",
       "venueFull": "NeurIPS 2024",
-      "topic": "reliable",
+      "topic": "data",
       "selected": true,
       "first": false,
       "title": "FIARSE: Model-Heterogeneous Federated Learning via Importance-Aware Submodel Extraction",
       "authors": "Feijie Wu, Xingchen Wang, Yaqing Wang, Tianci Liu, Lu Su, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.52202/079017-3672" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.52202/079017-3672"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -133,14 +178,23 @@
       "year": "2024",
       "venueShort": "ICML '24",
       "venueFull": "ICML 2024",
-      "topic": "efficient",
+      "topic": "llm",
       "selected": true,
       "first": false,
       "title": "Outlier Weighed Layerwise Sparsity (OWL): A Missing Secret Sauce for Pruning LLMs to High Sparsity",
       "authors": "Lu Yin, You Wu, Zhenyu Zhang, Cheng-Yu Hsieh, Yaqing Wang, Yiling Jia, Gen Li, Ajay Jaiswal, Mykola Pechenizkiy, Yi Liang, Michael Bendersky, Zhangyang Wang, Shiwei Liu",
       "links": [
-        { "label": "Paper", "url": "https://proceedings.mlr.press/v235/yin24e.html" },
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2310.05175" }
+        {
+          "label": "Paper",
+          "url": "https://proceedings.mlr.press/v235/yin24e.html"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2310.05175"
+        }
+      ],
+      "topics": [
+        "llm"
       ]
     },
     {
@@ -148,14 +202,23 @@
       "year": "2024",
       "venueShort": "ECCV '24",
       "venueFull": "ECCV 2024",
-      "topic": "efficient",
+      "topic": "multimodal",
       "selected": false,
       "first": false,
       "title": "AdaDiff: Accelerating Diffusion Models Through Step-Wise Adaptive Computation",
       "authors": "Shengkun Tang, Yaqing Wang, Caiwen Ding, Yi Liang, Yao Li, Dongkuan Xu",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1007/978-3-031-72986-7_5" },
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2309.17074" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1007/978-3-031-72986-7_5"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2309.17074"
+        }
+      ],
+      "topics": [
+        "multimodal"
       ]
     },
     {
@@ -163,13 +226,20 @@
       "year": "2024",
       "venueShort": "CVPR '24",
       "venueFull": "IEEE/CVF CVPR 2024",
-      "topic": "efficient",
+      "topic": "multimodal",
       "selected": true,
       "first": false,
       "title": "Omni-SMoLA: Boosting Generalist Multimodal Models with Soft Mixture of Low-Rank Experts",
       "authors": "Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1109/cvpr52733.2024.01347" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/cvpr52733.2024.01347"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "llm"
       ]
     },
     {
@@ -177,13 +247,20 @@
       "year": "2024",
       "venueShort": "ACL '24",
       "venueFull": "ACL 2024",
-      "topic": "knowledge",
+      "topic": "multimodal",
       "selected": false,
       "first": false,
       "title": "Unity in Diversity: Collaborative Pre-training Across Multimodal Medical Sources",
       "authors": "Xiaochen Wang, Junyu Luo, Jiaqi Wang, Yuan Zhong, Xiaokun Zhang, Yaqing Wang, Parminder Bhatia, Cao Xiao, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.18653/v1/2024.acl-long.199" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.18653/v1/2024.acl-long.199"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "data"
       ]
     },
     {
@@ -191,13 +268,20 @@
       "year": "2024",
       "venueShort": "KDD '24",
       "venueFull": "ACM SIGKDD 2024",
-      "topic": "knowledge",
+      "topic": "multimodal",
       "selected": false,
       "first": false,
       "title": "Synthesizing Multimodal Electronic Health Records via Predictive Diffusion Models",
       "authors": "Yuan Zhong, Xiaochen Wang, Jiaqi Wang, Xiaokun Zhang, Yaqing Wang, Mengdi Huai, Cao Xiao, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1145/3637528.3671836" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1145/3637528.3671836"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "data"
       ]
     },
     {
@@ -205,13 +289,20 @@
       "year": "2024",
       "venueShort": "LREC-COLING",
       "venueFull": "LREC-COLING 2024",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "CoRelation: Boosting Automatic ICD Coding through Contextualized Code Relation Learning",
       "authors": "Junyu Luo, Xiaochen Wang, Jiaqi Wang, Aofei Chang, Yaqing Wang, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.63317/2vxwzmvcn92u" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.63317/2vxwzmvcn92u"
+        }
+      ],
+      "topics": [
+        "data",
+        "llm"
       ]
     },
     {
@@ -219,13 +310,19 @@
       "year": "2024",
       "venueShort": "SDM '24",
       "venueFull": "SIAM SDM 2024",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "MedDiffusion: Boosting Health Risk Prediction via Diffusion-based Data Augmentation",
       "authors": "Yuan Zhong, Suhan Cui, Jiaqi Wang, Xiaochen Wang, Ziyi Yin, Yaqing Wang, Houping Xiao, Mengdi Huai, Ting Wang, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1137/1.9781611978032.58" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1137/1.9781611978032.58"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -233,13 +330,20 @@
       "year": "2023",
       "venueShort": "EMNLP '23",
       "venueFull": "EMNLP 2023",
-      "topic": "knowledge",
+      "topic": "multimodal",
       "selected": false,
       "first": false,
       "title": "Hierarchical Pretraining on Multimodal Electronic Health Records",
       "authors": "Xiaochen Wang, Junyu Luo, Jiaqi Wang, Ziyi Yin, Suhan Cui, Yuan Zhong, Yaqing Wang, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.18653/v1/2023.emnlp-main.171" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.18653/v1/2023.emnlp-main.171"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "data"
       ]
     },
     {
@@ -247,13 +351,19 @@
       "year": "2023",
       "venueShort": "EMNLP '23",
       "venueFull": "Findings of EMNLP 2023",
-      "topic": "efficient",
+      "topic": "llm",
       "selected": false,
       "first": false,
       "title": "HadSkip: Homotopic and Adaptive Layer Skipping of Pre-trained Language Models for Efficient Inference",
       "authors": "Haoyu Wang, Yaqing Wang, Tianci Liu, Tuo Zhao, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.283" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.283"
+        }
+      ],
+      "topics": [
+        "llm"
       ]
     },
     {
@@ -261,13 +371,20 @@
       "year": "2023",
       "venueShort": "EMNLP '23",
       "venueFull": "Findings of EMNLP 2023",
-      "topic": "reliable",
+      "topic": "llm",
       "selected": false,
       "first": false,
       "title": "Macedon: Minimizing Representation Coding Rate Reduction for Cross-Lingual Natural Language Understanding",
       "authors": "Haoyu Wang, Yaqing Wang, Huaxiu Yao, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.829" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.829"
+        }
+      ],
+      "topics": [
+        "llm",
+        "data"
       ]
     },
     {
@@ -275,13 +392,19 @@
       "year": "2023",
       "venueShort": "KDD '23",
       "venueFull": "ACM SIGKDD 2023",
-      "topic": "efficient",
+      "topic": "llm",
       "selected": false,
       "first": false,
       "title": "LightToken: A Task and Model-Agnostic Lightweight Token Embedding Framework for Pre-trained Language Models",
       "authors": "Haoyu Wang, Ruirui Li, Haoming Jiang, Zhengyang Wang, Xianfeng Tang, Bin Bi, Monica Cheng, Bing Yin, Yaqing Wang, Tuo Zhao, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1145/3580305.3599416" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1145/3580305.3599416"
+        }
+      ],
+      "topics": [
+        "llm"
       ]
     },
     {
@@ -289,13 +412,20 @@
       "year": "2023",
       "venueShort": "KDD '23",
       "venueFull": "ACM SIGKDD 2023",
-      "topic": "reliable",
+      "topic": "llm",
       "selected": false,
       "first": false,
       "title": "Macular: A Multi-Task Adversarial Framework for Cross-Lingual Natural Language Understanding",
       "authors": "Haoyu Wang, Yaqing Wang, Feijie Wu, Hongfei Xue, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1145/3580305.3599864" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1145/3580305.3599864"
+        }
+      ],
+      "topics": [
+        "llm",
+        "data"
       ]
     },
     {
@@ -303,13 +433,20 @@
       "year": "2023",
       "venueShort": "CVPR '23",
       "venueFull": "IEEE/CVF CVPR 2023",
-      "topic": "efficient",
+      "topic": "multimodal",
       "selected": false,
       "first": false,
       "title": "You Need Multiple Exiting: Dynamic Early Exiting for Accelerating Unified Vision Language Model",
       "authors": "Shengkun Tang, Yaqing Wang, Zhenglun Kong, Tianchi Zhang, Yao Li, Caiwen Ding, Yanzhi Wang, Yi Liang, Dongkuan Xu",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2211.11152" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2211.11152"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "llm"
       ]
     },
     {
@@ -317,14 +454,20 @@
       "year": "2023",
       "venueShort": "AAAI '23",
       "venueFull": "AAAI 2023",
-      "topic": "reliable",
+      "topic": "data",
       "selected": true,
       "first": false,
       "award": "Distinguished Paper Award",
       "title": "SimFair: A Unified Framework for Fairness-Aware Multi-Label Classification",
       "authors": "Tianci Liu, Haoyu Wang, Yaqing Wang, Xiaoqian Wang, Lu Su, Jing Gao",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2302.09683" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2302.09683"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -332,13 +475,19 @@
       "year": "2023",
       "venueShort": "SDM '23",
       "venueFull": "SIAM SDM 2023",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Knowledge-Enhanced Semi-Supervised Federated Learning for Aggregating Heterogeneous Lightweight Clients in IoT",
       "authors": "Jiaqi Wang*, Shenglai Zeng*, Zewei Long, Yaqing Wang, Houping Xiao, Fenglong Ma",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2303.02668" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2303.02668"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -346,13 +495,20 @@
       "year": "2023",
       "venueShort": "arXiv '23",
       "venueFull": "arXiv Preprint (arXiv:2310.12100)",
-      "topic": "efficient",
+      "topic": "multimodal",
       "selected": true,
       "first": true,
       "title": "Non-Intrusive Adaptation: Input-Centric Parameter-Efficient Fine-Tuning for Versatile Multimodal Modeling",
       "authors": "Yaqing Wang, Jialin Wu, Tanmaya Dabral, Jiageng Zhang, Geoff Brown, Chun-Ta Lu, Frederick Liu, Yi Liang, Bo Pang, Michael Bendersky, Radu Soricut",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2310.12100" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2310.12100"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "llm"
       ]
     },
     {
@@ -360,13 +516,20 @@
       "year": "2023",
       "venueShort": "arXiv '23",
       "venueFull": "arXiv Preprint (arXiv:2310.11593)",
-      "topic": "reasoning",
+      "topic": "llm",
       "selected": true,
       "first": true,
       "title": "Automated Evaluation of Personalized Text Generation Using Large Language Models",
       "authors": "Yaqing Wang, Jiepu Jiang, Mingyang Zhang, Cheng Li, Yi Liang, Qiaozhu Mei, Michael Bendersky",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2310.11593" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2310.11593"
+        }
+      ],
+      "topics": [
+        "llm",
+        "rl"
       ]
     },
     {
@@ -374,13 +537,19 @@
       "year": "2023",
       "venueShort": "arXiv '23",
       "venueFull": "arXiv Preprint (arXiv:2308.07968)",
-      "topic": "reasoning",
+      "topic": "llm",
       "selected": false,
       "first": false,
       "title": "Teach LLMs to Personalize — An Approach Inspired by Writing Education",
       "authors": "Cheng Li, Mingyang Zhang, Qiaozhu Mei, Yaqing Wang, Spurthi Amba Hombaiah, Yi Liang, Michael Bendersky",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2308.07968" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2308.07968"
+        }
+      ],
+      "topics": [
+        "llm"
       ]
     },
     {
@@ -388,14 +557,23 @@
       "year": "2022",
       "venueShort": "EMNLP '22",
       "venueFull": "EMNLP 2022",
-      "topic": "efficient",
+      "topic": "llm",
       "selected": true,
       "first": true,
       "title": "AdaMix: Mixture-of-Adaptations for Parameter-Efficient Model Tuning",
       "authors": "Yaqing Wang, Sahaj Agarwal, Subhabrata Mukherjee, Xiaodong Liu, Jing Gao, Ahmed Hassan Awadallah, Jianfeng Gao",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2205.12410" },
-        { "label": "Code", "url": "https://github.com/microsoft/AdaMix" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2205.12410"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/microsoft/AdaMix"
+        }
+      ],
+      "topics": [
+        "llm"
       ]
     },
     {
@@ -403,14 +581,24 @@
       "year": "2022",
       "venueShort": "NAACL '22",
       "venueFull": "Findings of NAACL 2022",
-      "topic": "efficient",
+      "topic": "llm",
       "selected": true,
       "first": true,
       "title": "LiST: Lite Prompted Self-Training Makes Parameter-Efficient Few-Shot Learners",
       "authors": "Yaqing Wang, Subhabrata Mukherjee, Xiaodong Liu, Jing Gao, Ahmed Hassan Awadallah, Jianfeng Gao",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2110.06274" },
-        { "label": "Code", "url": "https://github.com/microsoft/LiST" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2110.06274"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/microsoft/LiST"
+        }
+      ],
+      "topics": [
+        "llm",
+        "data"
       ]
     },
     {
@@ -418,13 +606,20 @@
       "year": "2022",
       "venueShort": "WWW '22",
       "venueFull": "The Web Conference (WWW) 2022",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "FedKC: Federated Knowledge Composition for Multilingual Natural Language Understanding",
       "authors": "Haoyu Wang, Handong Zhao, Yaqing Wang, Tong Yu, Jiuxiang Gu, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/10.1145/3485447.3511988" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/10.1145/3485447.3511988"
+        }
+      ],
+      "topics": [
+        "data",
+        "llm"
       ]
     },
     {
@@ -432,13 +627,19 @@
       "year": "2022",
       "venueShort": "ICDM '22",
       "venueFull": "IEEE ICDM 2022",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Heterogeneous Information Enhanced Prerequisite Learning in Massive Open Online Courses",
       "authors": "Tianqi Wang, Fenglong Ma, Yaqing Wang, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1109/icdm54844.2022.00155" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/icdm54844.2022.00155"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -446,26 +647,40 @@
       "year": "2022",
       "venueShort": "Ph.D. Thesis",
       "venueFull": "Ph.D. Dissertation, Purdue University",
-      "topic": "efficient",
+      "topic": "data",
       "selected": false,
       "first": true,
       "title": "Be More With Less: Scaling Deep-Learning with Minimal Supervision",
       "authors": "Yaqing Wang",
-      "links": []
+      "links": [],
+      "topics": [
+        "data",
+        "llm"
+      ]
     },
     {
       "id": "metast21",
       "year": "2021",
       "venueShort": "KDD '21",
       "venueFull": "ACM SIGKDD 2021",
-      "topic": "efficient",
+      "topic": "llm",
       "selected": true,
       "first": true,
       "title": "Meta Self-Training for Few-Shot Neural Sequence Labeling",
       "authors": "Yaqing Wang, Subhabrata Mukherjee, Haoda Chu, Yuancheng Tu, Ming Wu, Jing Gao, Ahmed Hassan Awadallah",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/pdf/10.1145/3447548.3467235" },
-        { "label": "Code", "url": "https://github.com/microsoft/MetaST" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3447548.3467235"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/microsoft/MetaST"
+        }
+      ],
+      "topics": [
+        "llm",
+        "data"
       ]
     },
     {
@@ -473,13 +688,20 @@
       "year": "2021",
       "venueShort": "KDD '21",
       "venueFull": "ACM SIGKDD 2021",
-      "topic": "reliable",
+      "topic": "multimodal",
       "selected": false,
       "first": true,
       "title": "Multimodal Emergent Fake News Detection via Meta Neural Process Networks",
       "authors": "Yaqing Wang, Fenglong Ma, Haoyu Wang, Kishlay Jha, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/pdf/10.1145/3447548.3467153" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3447548.3467153"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "data"
       ]
     },
     {
@@ -487,13 +709,20 @@
       "year": "2021",
       "venueShort": "EMNLP '21",
       "venueFull": "Findings of EMNLP 2021",
-      "topic": "knowledge",
+      "topic": "llm",
       "selected": false,
       "first": true,
       "title": "Learning from Language Description: Low-Shot Named Entity Recognition via Decomposed Framework",
       "authors": "Yaqing Wang, Haoda Chu, Chao Zhang, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/pdf/2109.05357.pdf" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2109.05357.pdf"
+        }
+      ],
+      "topics": [
+        "llm",
+        "data"
       ]
     },
     {
@@ -501,13 +730,20 @@
       "year": "2021",
       "venueShort": "EMNLP '21",
       "venueFull": "Findings of EMNLP 2021",
-      "topic": "knowledge",
+      "topic": "llm",
       "selected": false,
       "first": false,
       "title": "Knowledge-Guided Paraphrase Identification",
       "authors": "Haoyu Wang, Fenglong Ma, Yaqing Wang, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://aclanthology.org/2021.findings-emnlp.72.pdf" }
+        {
+          "label": "Paper",
+          "url": "https://aclanthology.org/2021.findings-emnlp.72.pdf"
+        }
+      ],
+      "topics": [
+        "llm",
+        "data"
       ]
     },
     {
@@ -515,13 +751,19 @@
       "year": "2021",
       "venueShort": "CIKM '21",
       "venueFull": "ACM CIKM 2021",
-      "topic": "efficient",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "A Lightweight Knowledge Graph Embedding Framework for Efficient Inference and Storage",
       "authors": "Haoyu Wang, Yaqing Wang, Defu Lian, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/abs/10.1145/3459637.3482224" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3459637.3482224"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -529,13 +771,19 @@
       "year": "2021",
       "venueShort": "CIKM '21",
       "venueFull": "ACM CIKM 2021",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "MedRetriever: Target-Driven Interpretable Health Risk Prediction via Retrieving Unstructured Medical Text",
       "authors": "Muchao Ye, Suhan Cui, Yaqing Wang, Junyu Luo, Cao Xiao, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/abs/10.1145/3459637.3482273" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/abs/10.1145/3459637.3482273"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -543,13 +791,19 @@
       "year": "2021",
       "venueShort": "WWW '21",
       "venueFull": "The Web Conference (WWW) 2021",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "MedPath: Augmenting Health Risk Prediction via Medical Knowledge Paths",
       "authors": "Muchao Ye, Suhan Cui, Yaqing Wang, Junyu Luo, Cao Xiao, Fenglong Ma",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/10.1145/3442381.3449860" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/10.1145/3442381.3449860"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -557,25 +811,34 @@
       "year": "2021",
       "venueShort": "BigData '21",
       "venueFull": "IEEE BigData 2021",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "FedTriNet: A Pseudo Labeling Method with Three Players for Federated Semi-Supervised Learning",
       "authors": "Liwei Che, Zewei Long, Jiaqi Wang, Yaqing Wang, Houping Xiao, Fenglong Ma",
-      "links": []
+      "links": [],
+      "topics": [
+        "data"
+      ]
     },
     {
       "id": "interhg21",
       "year": "2021",
       "venueShort": "BIBM '21",
       "venueFull": "IEEE BIBM 2021",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "InterHG: An Interpretable and Accurate Model for Hypothesis Generation",
       "authors": "Haoyu Wang, Xuan Wang, Yaqing Wang, Guangxu Xun, Kishlay Jha, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1109/bibm52615.2021.9669740" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/bibm52615.2021.9669740"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -583,13 +846,19 @@
       "year": "2021",
       "venueShort": "SDM '21",
       "venueFull": "SIAM SDM 2021",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Fair Classification Under Strict Unawareness",
       "authors": "Haoyu Wang, Hengtong Zhang, Yaqing Wang, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://epubs.siam.org/doi/abs/10.1137/1.9781611976700.23" }
+        {
+          "label": "Paper",
+          "url": "https://epubs.siam.org/doi/abs/10.1137/1.9781611976700.23"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -597,13 +866,19 @@
       "year": "2021",
       "venueShort": "SDM '21",
       "venueFull": "SIAM SDM 2021",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Towards Learning Outcome Prediction via Modeling Question Explanations and Student Responses",
       "authors": "Tianqi Wang, Fenglong Ma, Yaqing Wang, Tang Tang, Longfei Zhang, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://epubs.siam.org/doi/abs/10.1137/1.9781611976700.78" }
+        {
+          "label": "Paper",
+          "url": "https://epubs.siam.org/doi/abs/10.1137/1.9781611976700.78"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -611,13 +886,19 @@
       "year": "2021",
       "venueShort": "arXiv '21",
       "venueFull": "arXiv Preprint (arXiv:2109.04533)",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "FedCon: A Contrastive Framework for Federated Semi-Supervised Learning",
       "authors": "Zewei Long, Jiaqi Wang, Yaqing Wang, Houping Xiao, Fenglong Ma",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2109.04533" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2109.04533"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -625,14 +906,20 @@
       "year": "2020",
       "venueShort": "KDD '20",
       "venueFull": "ACM SIGKDD 2020",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": true,
       "first": true,
       "award": "Oral · 5.8% Acceptance",
       "title": "Automatic Validation of Textual Attribute Values in E-Commerce Catalog by Learning with Limited Labeled Data",
       "authors": "Yaqing Wang, Yifan Ethan Xu, Xian Li, Xin Luna Dong, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/pdf/2006.08779.pdf" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2006.08779.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -640,14 +927,24 @@
       "year": "2020",
       "venueShort": "AAAI '20",
       "venueFull": "AAAI 2020",
-      "topic": "reliable",
+      "topic": "rl",
       "selected": false,
       "first": true,
       "title": "Weak Supervision for Fake News Detection via Reinforcement Learning",
       "authors": "Yaqing Wang, Weifeng Yang, Fenglong Ma, Jin Xu, Bin Zhong, Qiang Deng, Jing Gao",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/1912.12520" },
-        { "label": "Data", "url": "https://github.com/yaqingwang/WeFEND-AAAI20" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/1912.12520"
+        },
+        {
+          "label": "Data",
+          "url": "https://github.com/yaqingwang/WeFEND-AAAI20"
+        }
+      ],
+      "topics": [
+        "rl",
+        "data"
       ]
     },
     {
@@ -655,13 +952,19 @@
       "year": "2020",
       "venueShort": "CIKM '20",
       "venueFull": "ACM CIKM 2020",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": true,
       "title": "Efficient Knowledge Graph Validation via Cross-Graph Representation Learning",
       "authors": "Yaqing Wang, Fenglong Ma, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/abs/2008.06995" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2008.06995"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -669,13 +972,19 @@
       "year": "2020",
       "venueShort": "SDM '20",
       "venueFull": "SIAM SDM 2020",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": true,
       "title": "Rare Disease Prediction by Generating Quality-Assured Electronic Health Records",
       "authors": "Fenglong Ma*, Yaqing Wang*, Jing Gao, Houping Xiao, Jing Zhou",
       "links": [
-        { "label": "Paper", "url": "https://epubs.siam.org/doi/pdf/10.1137/1.9781611976236.58" }
+        {
+          "label": "Paper",
+          "url": "https://epubs.siam.org/doi/pdf/10.1137/1.9781611976236.58"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -683,13 +992,19 @@
       "year": "2020",
       "venueShort": "KDD '20",
       "venueFull": "ACM SIGKDD 2020",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": true,
       "first": false,
       "title": "AutoKnow: Self-Driving Knowledge Collection for Products of Thousands of Types",
       "authors": "Xin Luna Dong, Xiang He, Andrey Kan, Xian Li, Yan Liang, ..., Yaqing Wang, Christos Faloutsos, Andrew McCallum, Jiawei Han",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/pdf/2006.13473.pdf" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2006.13473.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -697,13 +1012,19 @@
       "year": "2020",
       "venueShort": "ICDM '20",
       "venueFull": "IEEE ICDM 2020",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "LP-Explain: Local Pictorial Explanation for Outliers",
       "authors": "Haoyu Liu, Fenglong Ma, Yaqing Wang, Shibo He, Jiming Chen, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://ieeexplore.ieee.org/abstract/document/9338295" }
+        {
+          "label": "Paper",
+          "url": "https://ieeexplore.ieee.org/abstract/document/9338295"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -711,13 +1032,19 @@
       "year": "2020",
       "venueShort": "arXiv '20",
       "venueFull": "arXiv Preprint (arXiv:2004.10267)",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": true,
       "title": "Decomposed Adversarial Learned Inference",
       "authors": "Hanbo Li*, Yaqing Wang*, Changyou Chen, Jing Gao",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2004.10267" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2004.10267"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -725,13 +1052,19 @@
       "year": "2020",
       "venueShort": "arXiv '20",
       "venueFull": "arXiv Preprint (arXiv:2012.03292)",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "FedSemi: An Adaptive Federated Semi-Supervised Learning Framework",
       "authors": "Zewei Long, Liwei Che, Yaqing Wang, Muchao Ye, Junyu Luo, Jinze Wu, Houping Xiao, Fenglong Ma",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2012.03292" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2012.03292"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -739,13 +1072,19 @@
       "year": "2020",
       "venueShort": "arXiv '20",
       "venueFull": "arXiv Preprint (arXiv:2012.02420)",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "MedLane: A Benchmark Dataset for Understandable Medical Language Translation",
       "authors": "Junyu Luo, Zifei Zheng, Hanzhong Ye, Muchao Ye, Yaqing Wang, Quanzeng You, Cao Xiao, Fenglong Ma",
       "links": [
-        { "label": "arXiv", "url": "https://arxiv.org/abs/2012.02420" }
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2012.02420"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -753,13 +1092,19 @@
       "year": "2019",
       "venueShort": "KDD '19",
       "venueFull": "ACM SIGKDD 2019",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Hypothesis Generation From Text Based On Co-Evolution Of Biomedical Concepts",
       "authors": "Kishlay Jha, Guangxu Xun, Yaqing Wang, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "https://dl.acm.org/doi/10.1145/3292500.3330977" }
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/10.1145/3292500.3330977"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -767,13 +1112,19 @@
       "year": "2019",
       "venueShort": "Bioinf. '19",
       "venueFull": "Bioinformatics (Oxford Univ. Press) 2019",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "MeSHProbeNet: A Self-Attentive Probe Net for MeSH Indexing",
       "authors": "Guangxu Xun, Kishlay Jha, Ye Yuan, Yaqing Wang, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "./files/19/bioinformatics19.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/19/bioinformatics19.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -781,13 +1132,19 @@
       "year": "2019",
       "venueShort": "BMC '19",
       "venueFull": "BMC Medical Informatics and Decision Making, 2019",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Incorporating Medical Code Descriptions for Diagnosis Prediction in Healthcare",
       "authors": "Fenglong Ma, Yaqing Wang, Houping Xiao, Ye Yuan, Radha Chitta, Jing Zhou, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1186/s12911-019-0961-2" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1186/s12911-019-0961-2"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -795,13 +1152,19 @@
       "year": "2019",
       "venueShort": "BMC '19",
       "venueFull": "BMC Bioinformatics, 2019",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "A Hybrid Self-Attention Deep Learning Framework for Multivariate Sleep Stage Classification",
       "authors": "Ye Yuan, Kebin Jia, Fenglong Ma, Guangxu Xun, Yaqing Wang, Lu Su, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1186/s12859-019-3075-z" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1186/s12859-019-3075-z"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -809,17 +1172,33 @@
       "year": "2018",
       "venueShort": "KDD '18",
       "venueFull": "ACM SIGKDD 2018",
-      "topic": "reliable",
+      "topic": "multimodal",
       "selected": true,
       "first": true,
       "award": "#5 Most Influential @ KDD '18 (Paperdigest)",
       "title": "EANN: Event Adversarial Neural Networks for Multi-Modal Fake News Detection",
       "authors": "Yaqing Wang, Fenglong Ma, Zhiwei Jin, Ye Yuan, Guangxu Xun, Kishlay Jha, Lu Su, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "./files/18/kdd18_eann.pdf" },
-        { "label": "Code", "url": "https://github.com/yaqingwang/EANN-KDD18" },
-        { "label": "Video", "url": "https://www.youtube.com/watch?v=7_n0zFqoJoM" },
-        { "label": "Poster", "url": "./files/18/kdd18_poster.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/18/kdd18_eann.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/yaqingwang/EANN-KDD18"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=7_n0zFqoJoM"
+        },
+        {
+          "label": "Poster",
+          "url": "./files/18/kdd18_poster.pdf"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "data"
       ]
     },
     {
@@ -827,13 +1206,19 @@
       "year": "2018",
       "venueShort": "ICDM '18",
       "venueFull": "IEEE ICDM 2018",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": true,
       "title": "Interpretable Word Embeddings for Medical Domain",
       "authors": "Kishlay Jha*, Yaqing Wang*, Guangxu Xun, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "./files/18/icdm18a.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/18/icdm18a.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -841,13 +1226,19 @@
       "year": "2018",
       "venueShort": "BIBM '18",
       "venueFull": "IEEE BIBM 2018",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "A General Framework for Diagnosis Prediction via Incorporating Medical Code Descriptions",
       "authors": "Fenglong Ma, Yaqing Wang, Houping Xiao, Ye Yuan, Radha Chitta, Jing Zhou, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "./files/18/bibm18_framework.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/18/bibm18_framework.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -855,13 +1246,19 @@
       "year": "2018",
       "venueShort": "BIBM '18",
       "venueFull": "IEEE BIBM 2018",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Multivariate Sleep Stage Classification Using Hybrid Self-Attentive Deep Learning Networks",
       "authors": "Ye Yuan, Kebin Jia, Fenglong Ma, Guangxu Xun, Yaqing Wang, Lu Su, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "https://ieeexplore.ieee.org/abstract/document/8621146" }
+        {
+          "label": "Paper",
+          "url": "https://ieeexplore.ieee.org/abstract/document/8621146"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -869,13 +1266,20 @@
       "year": "2018",
       "venueShort": "ICDM '18",
       "venueFull": "IEEE ICDM 2018",
-      "topic": "knowledge",
+      "topic": "multimodal",
       "selected": false,
       "first": false,
       "title": "MuVAN: A Multi-View Attention Network for Multivariate Temporal Data",
       "authors": "Ye Yuan, Guangxu Xun, Fenglong Ma, Yaqing Wang, Nan Du, Kebin Jia, Lu Su, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "./files/18/icdm18b_muvan.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/18/icdm18b_muvan.pdf"
+        }
+      ],
+      "topics": [
+        "multimodal",
+        "data"
       ]
     },
     {
@@ -883,13 +1287,19 @@
       "year": "2018",
       "venueShort": "MobiCom '18",
       "venueFull": "ACM MobiCom 2018",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Towards Environment Independent Device Free Human Activity Recognition",
       "authors": "Wenjun Jiang, Chenglin Miao, Fenglong Ma, Shuochao Yao, Yaqing Wang, Xin Ma, Chen Song, Ye Yuan, Hongfei Xue, Dimitrios Koutsonikolas, Wenyao Xu, Lu Su",
       "links": [
-        { "label": "Paper", "url": "./files/18/mobicom18.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/18/mobicom18.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -897,13 +1307,19 @@
       "year": "2018",
       "venueShort": "KDD '18",
       "venueFull": "ACM SIGKDD 2018",
-      "topic": "knowledge",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Concepts-Bridges: Uncovering Conceptual Bridges Based on Biomedical Concept Evolution",
       "authors": "Kishlay Jha, Guangxu Xun, Yaqing Wang, Vishrawas Gopalakrishnan, Aidong Zhang",
       "links": [
-        { "label": "Paper", "url": "./files/18/kdd18b_kishlay.pdf" }
+        {
+          "label": "Paper",
+          "url": "./files/18/kdd18b_kishlay.pdf"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -911,13 +1327,19 @@
       "year": "2018",
       "venueShort": "ASONAM '18",
       "venueFull": "IEEE/ACM ASONAM 2018",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": false,
       "title": "Leveraging the Power of Informative Users for Local Event Detection",
       "authors": "Hengtong Zhang, Fenglong Ma, Yaliang Li, Chao Zhang, Tianqi Wang, Yaqing Wang, Jing Gao, Lu Su",
       "links": [
-        { "label": "Paper", "url": "https://doi.org/10.1109/asonam.2018.8508618" }
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/asonam.2018.8508618"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     },
     {
@@ -925,14 +1347,23 @@
       "year": "2017",
       "venueShort": "ICDM '17",
       "venueFull": "IEEE ICDM 2017",
-      "topic": "reliable",
+      "topic": "data",
       "selected": false,
       "first": true,
       "title": "Discovering Truths from Distributed Data",
       "authors": "Yaqing Wang, Fenglong Ma, Lu Su, Jing Gao",
       "links": [
-        { "label": "Paper", "url": "./files/17/icdm17.pdf" },
-        { "label": "Code", "url": "https://github.com/yaqingwang/Discoverying-Truths-from-Distributed-Data" }
+        {
+          "label": "Paper",
+          "url": "./files/17/icdm17.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/yaqingwang/Discoverying-Truths-from-Distributed-Data"
+        }
+      ],
+      "topics": [
+        "data"
       ]
     }
   ]

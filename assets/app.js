@@ -8,12 +8,12 @@
     '2026', '2025', '2024', '2023', '2022',
     '2021', '2020', '2019', '2018', '2017',
   ];
-  const ALLOWED_TOPICS = new Set(['reasoning', 'efficient', 'reliable', 'knowledge']);
+  const ALLOWED_TOPICS = new Set(['rl', 'llm', 'multimodal', 'data']);
   const BADGE_CLASS_BY_TOPIC = {
-    reasoning: 'badge-reasoning',
-    efficient: 'badge-efficient',
-    reliable: 'badge-reliable',
-    knowledge: 'badge-knowledge',
+    rl: 'badge-rl',
+    llm: 'badge-llm',
+    multimodal: 'badge-multimodal',
+    data: 'badge-data',
   };
 
   function isSafeUrl(url) {
@@ -156,7 +156,10 @@
       const filtered = publications.filter((p) => {
         if (activeScope === 'selected' && !p.selected) return false;
         if (activeScope === 'first' && !p.first) return false;
-        if (activeTopic !== 'all' && p.topic !== activeTopic) return false;
+        if (activeTopic !== 'all') {
+          const tags = Array.isArray(p.topics) ? p.topics : [p.topic];
+          if (!tags.includes(activeTopic)) return false;
+        }
         if (q) {
           const hay = (
             p.title + ' ' + p.authors + ' ' + p.venueShort + ' ' + p.venueFull + ' ' + p.year
@@ -190,7 +193,7 @@
         section.appendChild(yrHeader);
 
         group.forEach((p) => {
-          const topicKey = ALLOWED_TOPICS.has(p.topic) ? p.topic : 'knowledge';
+          const topicKey = ALLOWED_TOPICS.has(p.topic) ? p.topic : 'data';
           const row = document.createElement('article');
           row.className = 'pub-row';
 
