@@ -356,6 +356,10 @@ body.fx-dark {
   font-size: inherit;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 /* Section Headers */
 .page-section {
   display: flex;
@@ -746,15 +750,25 @@ body.fx-dark {
 
 .timeline-head {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
 }
 
 .timeline-org {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   font-size: 0.98rem;
   font-weight: 600;
   color: var(--fx-tx);
+}
+
+.org-logo {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .timeline-row:last-child {
