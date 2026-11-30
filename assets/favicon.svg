@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#fffcf0" stroke="#d5d2c5" stroke-width="3"/>
+  <rect x="10" y="10" width="10" height="10" rx="2.5" fill="#af3029"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#100f0f">YW</text>
+</svg>
